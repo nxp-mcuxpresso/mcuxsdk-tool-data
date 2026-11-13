@@ -8,5 +8,5 @@
 recommended_boards: 
   - full_name: 'MIMX93W32xxxxxM'
     recommended_boards: 
-      - id: 'mcimx93wevk'
-        name: 'MCIMX93W-EVK'
+      - id: 'frdmimx93w'
+        name: 'FRDM-IMX93W'
