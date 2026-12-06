@@ -12,5 +12,5 @@ href: ''
 image: ''
 parts: 
   - device: 'MIMXRT2663'
-    part_name: 'MIMXRT2663CVVAA'
+    part_name: 'MIMXRT2663XVVAA'
 kits: [ ]

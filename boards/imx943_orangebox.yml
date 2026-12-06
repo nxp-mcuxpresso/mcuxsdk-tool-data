@@ -12,5 +12,5 @@ href: ''
 image: ''
 parts: 
   - device: 'MIMX94398'
-    part_name: 'MIMX94398AVKM'
+    part_name: 'MIMX94398DVKM'
 kits: [ ]
