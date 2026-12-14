@@ -9,7 +9,7 @@ name: 'FRDM-IMXRT1152'
 display_name: 'Freedom Development Board for for MIMXRT1152'
 overview: ''
 href: ''
-image: ''
+image: 'tool_data/boards/images/frdmimxrt1152.png'
 parts: 
   - device: 'MIMXRT1152'
     part_name: 'MIMXRT1152XHM8B'

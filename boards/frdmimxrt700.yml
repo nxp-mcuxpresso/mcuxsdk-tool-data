@@ -9,7 +9,7 @@ name: 'FRDM-IMXRT700'
 display_name: 'FRDM-IMXRT700'
 overview: '<p>FRDM-IMXRT700 supports development for the MIMXRT798, MIMXRT758 and MIMXRT735 products and its features make it ideal for portable HMI applications.&nbsp;</p><br>'
 href: ''
-image: ''
+image: 'tool_data/boards/images/frdmimxrt700.png'
 parts: 
   - device: 'MIMXRT798S'
     part_name: 'MIMXRT798SGVKB'

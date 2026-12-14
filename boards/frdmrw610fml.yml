@@ -9,7 +9,7 @@ name: 'FRDM-RW610FML'
 display_name: 'High-Performance Certified Wi-Fi 6 and Bluetooth Low Energy combo module with integrated MCU'
 overview: '<p>RW610FML is a low-power, highperformance, certified WiFi, and Bluetooth combo module supporting IEEE 802.11a/b/g/n/ac/ax and Bluetooth Low Energy (Bluetooth LE) 5.4 protocols.</p><p>RW610FML provides a comprehensive set of peripheral interfaces, including GPIOs, SDIO, UART, SPI, PCM, I²C, I²S, PWM, ADC, DAC, USB, JTAG, SWD, LCD, DMIC, ACOMP, UTICK, USIM, WCI-2, and PTA, supported via pin multiplexing. These interfaces enable flexible system design and support a wide range of consumer applications.</p>'
 href: ''
-image: ''
+image: 'tool_data/boards/images/frdmrw610fml.png'
 parts: 
   - device: 'RW610'
     part_name: 'RW610FMLA2AI'
